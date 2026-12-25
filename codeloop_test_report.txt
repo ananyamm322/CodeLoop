@@ -1,0 +1,1020 @@
+CODELOOP SELENIUM TEST REPORT
+=======================================================
+Date: 2026-12-19 00:02:58.598599
+Website: http://127.0.0.1:5500/
+Test account: selenium_4c1527fd@test.com
+
+TOTAL: 8
+PASSED: 1
+FAILED: 7
+
+TEST DETAILS
+-------------------------------------------------------
+PASS: Signup and dashboard
+FAIL: Tutorials JavaScript and C
+Traceback (most recent call last):
+  File "D:\codeloop_backend\test_codeloop_full.py", line 86, in record
+    function()
+    ~~~~~~~~^^
+  File "D:\codeloop_backend\test_codeloop_full.py", line 208, in test_tutorials
+    click_navigation("Tutorials")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\codeloop_backend\test_codeloop_full.py", line 74, in click_navigation
+    button.click()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\Hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webelement.py", line 117, in click
+    self._execute(Command.CLICK_ELEMENT)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webelement.py", line 532, in _execute
+    return self._parent.execute(command, params)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element <button class="nv on">...</button> is not clickable at point (234, 26). Other element would receive the click: <div id="sp">...</div>
+  (Session info: chrome=158.0.8127.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff78fe42c85]
+	(No symbol) [0x7ff78fd44b20]
+	(No symbol) [0x7ff78fbb4313]
+	(No symbol) [0x7ff7903c5a42]
+	(No symbol) [0x7ff7903c405a]
+	(No symbol) [0x7ff7903c1f4f]
+	(No symbol) [0x7ff7903c16e0]
+	(No symbol) [0x7ff7903b6362]
+	(No symbol) [0x7ff7903d2b4a]
+	(No symbol) [0x7ff7903b5da9]
+	(No symbol) [0x7ff7903b5d40]
+	(No symbol) [0x7ff78fbe8551]
+	(No symbol) [0x7ff78fbcd3f1]
+	(No symbol) [0x7ff78fbce723]
+	(No symbol) [0x7ff7902a6cdf]
+	(No symbol) [0x7ff7902c83b8]
+	(No symbol) [0x7ff7902bca88]
+	(No symbol) [0x7ff78ff6aede]
+	(No symbol) [0x7ff78fd54003]
+	(No symbol) [0x7ff78fd4ebd4]
+	(No symbol) [0x7ff78fd4ed64]
+	(No symbol) [0x7ff78fd3796c]
+	(No symbol) [0x7ffaefade8d7]
+	(No symbol) [0x7ffaf174c53c]
+
+
+PAGE TEXT:
+CodeLoop
+while (learning) { build(); }
+CodeLoop
+Tutorials
+Projects
+Doubt Forum
+Hackathon Alerts
+Reference Books
+Selenium Test · Student · CSE
+Log out
+Language:
+JavaScript
+C
+HTML (soon)
+CSS (soon)
+Python (soon)
+Java (soon)
+JavaScript tutorial
+
+0 of 49 lessons finished
+
+JavaScript Basics
+JS Home
+🔒 JS Introduction
+🔒 JS Where To
+🔒 JS Output
+🔒 JS Syntax
+🔒 JS Operators
+🔒 JS If Conditions
+🔒 JS Loops
+🔒 JS Strings
+🔒 JS Numbers
+🔒 JS Functions
+🔒 JS Timers
+🔒 JS Objects
+🔒 JS Scope
+🔒 JS Dates
+🔒 JS Arrays
+🔒 JS Sets
+🔒 JS Maps
+🔒 JS Iterations
+🔒 JS Math
+🔒 JS RegExp
+🔒 JS Data Types
+🔒 JS Errors
+🔒 JS Debugging
+🔒 JS Style Guide
+🔒 JS Reference
+🔒 JS Projects
+🔒 JS Versions
+🔒 JS HTML DOM
+🔒 JS HTML Events
+🔒 JS HTML First
+JS Web API
+🔒 JS Window API
+🔒 JS Fetch API
+🔒 JS JSON
+🔒 JS Web API
+JS Advanced
+🔒 JS Temporal
+🔒 JS Functions (Advanced)
+🔒 JS Objects (Advanced)
+🔒 JS Classes
+🔒 JS Asynchronous
+🔒 JS Modules
+🔒 JS Meta & Proxy
+🔒 JS Typed Arrays
+🔒 JS DOM Navigation
+🔒 JS Graphics
+Old Technologies
+🔒 JS AJAX
+🔒 JS jQuery
+🔒 JS JSONP
+JS Examples
+🔒 JS Examples
+
+Lesson 1 of 49
+
+JS Home
+
+JavaScript is the language that makes web pages come alive: buttons click, menus open, games run. Press Run to run your first line.
+
+Example: read it, then press Run to see its output
+Run code
+Reset
+Output
+Press Run code to see the output here.
+Practice: Print your own name with console.log.
+Write similar code from scratch, without copying the example.
+
+Run
+Check my code
+Practice output
+Press Run to see your program’s output here.
+Next lesson →
+Pass the practice to unlock the next lesson.
+FAIL: Projects archive and upload form
+Traceback (most recent call last):
+  File "D:\codeloop_backend\test_codeloop_full.py", line 86, in record
+    function()
+    ~~~~~~~~^^
+  File "D:\codeloop_backend\test_codeloop_full.py", line 254, in test_projects
+    click_navigation("Projects")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "D:\codeloop_backend\test_codeloop_full.py", line 74, in click_navigation
+    button.click()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\Hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webelement.py", line 117, in click
+    self._execute(Command.CLICK_ELEMENT)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webelement.py", line 532, in _execute
+    return self._parent.execute(command, params)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element <button class="nv">...</button> is not clickable at point (318, 26). Other element would receive the click: <div id="sp">...</div>
+  (Session info: chrome=158.0.8127.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff78fe42c85]
+	(No symbol) [0x7ff78fd44b20]
+	(No symbol) [0x7ff78fbb4313]
+	(No symbol) [0x7ff7903c5a42]
+	(No symbol) [0x7ff7903c405a]
+	(No symbol) [0x7ff7903c1f4f]
+	(No symbol) [0x7ff7903c16e0]
+	(No symbol) [0x7ff7903b6362]
+	(No symbol) [0x7ff7903d2b4a]
+	(No symbol) [0x7ff7903b5da9]
+	(No symbol) [0x7ff7903b5d40]
+	(No symbol) [0x7ff78fbe8551]
+	(No symbol) [0x7ff78fbcd3f1]
+	(No symbol) [0x7ff78fbce723]
+	(No symbol) [0x7ff7902a6cdf]
+	(No symbol) [0x7ff7902c83b8]
+	(No symbol) [0x7ff7902bca88]
+	(No symbol) [0x7ff78ff6aede]
+	(No symbol) [0x7ff78fd54003]
+	(No symbol) [0x7ff78fd4ebd4]
+	(No symbol) [0x7ff78fd4ed64]
+	(No symbol) [0x7ff78fd3796c]
+	(No symbol) [0x7ffaefade8d7]
+	(No symbol) [0x7ffaf174c53c]
+
+
+PAGE TEXT:
+CodeLoop
+while (learning) { build(); }
+CodeLoop
+Tutorials
+Projects
+Doubt Forum
+Hackathon Alerts
+Reference Books
+Selenium Test · Student · CSE
+Log out
+Language:
+JavaScript
+C
+HTML (soon)
+CSS (soon)
+Python (soon)
+Java (soon)
+JavaScript tutorial
+
+0 of 49 lessons finished
+
+JavaScript Basics
+JS Home
+🔒 JS Introduction
+🔒 JS Where To
+🔒 JS Output
+🔒 JS Syntax
+🔒 JS Operators
+🔒 JS If Conditions
+🔒 JS Loops
+🔒 JS Strings
+🔒 JS Numbers
+🔒 JS Functions
+🔒 JS Timers
+🔒 JS Objects
+🔒 JS Scope
+🔒 JS Dates
+🔒 JS Arrays
+🔒 JS Sets
+🔒 JS Maps
+🔒 JS Iterations
+🔒 JS Math
+🔒 JS RegExp
+🔒 JS Data Types
+🔒 JS Errors
+🔒 JS Debugging
+🔒 JS Style Guide
+🔒 JS Reference
+🔒 JS Projects
+🔒 JS Versions
+🔒 JS HTML DOM
+🔒 JS HTML Events
+🔒 JS HTML First
+JS Web API
+🔒 JS Window API
+🔒 JS Fetch API
+🔒 JS JSON
+🔒 JS Web API
+JS Advanced
+🔒 JS Temporal
+🔒 JS Functions (Advanced)
+🔒 JS Objects (Advanced)
+🔒 JS Classes
+🔒 JS Asynchronous
+🔒 JS Modules
+🔒 JS Meta & Proxy
+🔒 JS Typed Arrays
+🔒 JS DOM Navigation
+🔒 JS Graphics
+Old Technologies
+🔒 JS AJAX
+🔒 JS jQuery
+🔒 JS JSONP
+JS Examples
+🔒 JS Examples
+
+Lesson 1 of 49
+
+JS Home
+
+JavaScript is the language that makes web pages come alive: buttons click, menus open, games run. Press Run to run your first line.
+
+Example: read it, then press Run to see its output
+Run code
+Reset
+Output
+Press Run code to see the output here.
+Practice: Print your own name with console.log.
+Write similar code from scratch, without copying the example.
+
+Run
+Check my code
+Practice output
+Press Run to see your program’s output here.
+Next lesson →
+Pass the practice to unlock the next lesson.
+FAIL: Doubt forum
+Traceback (most recent call last):
+  File "D:\codeloop_backend\test_codeloop_full.py", line 86, in record
+    function()
+    ~~~~~~~~^^
+  File "D:\codeloop_backend\test_codeloop_full.py", line 292, in test_doubt_forum
+    click_navigation("Doubt Forum")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\codeloop_backend\test_codeloop_full.py", line 74, in click_navigation
+    button.click()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\Hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webelement.py", line 117, in click
+    self._execute(Command.CLICK_ELEMENT)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webelement.py", line 532, in _execute
+    return self._parent.execute(command, params)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element <button class="nv">...</button> is not clickable at point (415, 26). Other element would receive the click: <div id="sp">...</div>
+  (Session info: chrome=158.0.8127.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff78fe42c85]
+	(No symbol) [0x7ff78fd44b20]
+	(No symbol) [0x7ff78fbb4313]
+	(No symbol) [0x7ff7903c5a42]
+	(No symbol) [0x7ff7903c405a]
+	(No symbol) [0x7ff7903c1f4f]
+	(No symbol) [0x7ff7903c16e0]
+	(No symbol) [0x7ff7903b6362]
+	(No symbol) [0x7ff7903d2b4a]
+	(No symbol) [0x7ff7903b5da9]
+	(No symbol) [0x7ff7903b5d40]
+	(No symbol) [0x7ff78fbe8551]
+	(No symbol) [0x7ff78fbcd3f1]
+	(No symbol) [0x7ff78fbce723]
+	(No symbol) [0x7ff7902a6cdf]
+	(No symbol) [0x7ff7902c83b8]
+	(No symbol) [0x7ff7902bca88]
+	(No symbol) [0x7ff78ff6aede]
+	(No symbol) [0x7ff78fd54003]
+	(No symbol) [0x7ff78fd4ebd4]
+	(No symbol) [0x7ff78fd4ed64]
+	(No symbol) [0x7ff78fd3796c]
+	(No symbol) [0x7ffaefade8d7]
+	(No symbol) [0x7ffaf174c53c]
+
+
+PAGE TEXT:
+CodeLoop
+while (learning) { build(); }
+CodeLoop
+Tutorials
+Projects
+Doubt Forum
+Hackathon Alerts
+Reference Books
+Selenium Test · Student · CSE
+Log out
+Language:
+JavaScript
+C
+HTML (soon)
+CSS (soon)
+Python (soon)
+Java (soon)
+JavaScript tutorial
+
+0 of 49 lessons finished
+
+JavaScript Basics
+JS Home
+🔒 JS Introduction
+🔒 JS Where To
+🔒 JS Output
+🔒 JS Syntax
+🔒 JS Operators
+🔒 JS If Conditions
+🔒 JS Loops
+🔒 JS Strings
+🔒 JS Numbers
+🔒 JS Functions
+🔒 JS Timers
+🔒 JS Objects
+🔒 JS Scope
+🔒 JS Dates
+🔒 JS Arrays
+🔒 JS Sets
+🔒 JS Maps
+🔒 JS Iterations
+🔒 JS Math
+🔒 JS RegExp
+🔒 JS Data Types
+🔒 JS Errors
+🔒 JS Debugging
+🔒 JS Style Guide
+🔒 JS Reference
+🔒 JS Projects
+🔒 JS Versions
+🔒 JS HTML DOM
+🔒 JS HTML Events
+🔒 JS HTML First
+JS Web API
+🔒 JS Window API
+🔒 JS Fetch API
+🔒 JS JSON
+🔒 JS Web API
+JS Advanced
+🔒 JS Temporal
+🔒 JS Functions (Advanced)
+🔒 JS Objects (Advanced)
+🔒 JS Classes
+🔒 JS Asynchronous
+🔒 JS Modules
+🔒 JS Meta & Proxy
+🔒 JS Typed Arrays
+🔒 JS DOM Navigation
+🔒 JS Graphics
+Old Technologies
+🔒 JS AJAX
+🔒 JS jQuery
+🔒 JS JSONP
+JS Examples
+🔒 JS Examples
+
+Lesson 1 of 49
+
+JS Home
+
+JavaScript is the language that makes web pages come alive: buttons click, menus open, games run. Press Run to run your first line.
+
+Example: read it, then press Run to see its output
+Run code
+Reset
+Output
+Press Run code to see the output here.
+Practice: Print your own name with console.log.
+Write similar code from scratch, without copying the example.
+
+Run
+Check my code
+Practice output
+Press Run to see your program’s output here.
+Next lesson →
+Pass the practice to unlock the next lesson.
+FAIL: Hackathon alerts
+Traceback (most recent call last):
+  File "D:\codeloop_backend\test_codeloop_full.py", line 86, in record
+    function()
+    ~~~~~~~~^^
+  File "D:\codeloop_backend\test_codeloop_full.py", line 332, in test_hackathons
+    click_navigation("Hackathon Alerts")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\codeloop_backend\test_codeloop_full.py", line 74, in click_navigation
+    button.click()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\Hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webelement.py", line 117, in click
+    self._execute(Command.CLICK_ELEMENT)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webelement.py", line 532, in _execute
+    return self._parent.execute(command, params)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element <button class="nv">...</button> is not clickable at point (542, 26). Other element would receive the click: <div id="sp">...</div>
+  (Session info: chrome=158.0.8127.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff78fe42c85]
+	(No symbol) [0x7ff78fd44b20]
+	(No symbol) [0x7ff78fbb4313]
+	(No symbol) [0x7ff7903c5a42]
+	(No symbol) [0x7ff7903c405a]
+	(No symbol) [0x7ff7903c1f4f]
+	(No symbol) [0x7ff7903c16e0]
+	(No symbol) [0x7ff7903b6362]
+	(No symbol) [0x7ff7903d2b4a]
+	(No symbol) [0x7ff7903b5da9]
+	(No symbol) [0x7ff7903b5d40]
+	(No symbol) [0x7ff78fbe8551]
+	(No symbol) [0x7ff78fbcd3f1]
+	(No symbol) [0x7ff78fbce723]
+	(No symbol) [0x7ff7902a6cdf]
+	(No symbol) [0x7ff7902c83b8]
+	(No symbol) [0x7ff7902bca88]
+	(No symbol) [0x7ff78ff6aede]
+	(No symbol) [0x7ff78fd54003]
+	(No symbol) [0x7ff78fd4ebd4]
+	(No symbol) [0x7ff78fd4ed64]
+	(No symbol) [0x7ff78fd3796c]
+	(No symbol) [0x7ffaefade8d7]
+	(No symbol) [0x7ffaf174c53c]
+
+
+PAGE TEXT:
+CodeLoop
+while (learning) { build(); }
+CodeLoop
+Tutorials
+Projects
+Doubt Forum
+Hackathon Alerts
+Reference Books
+Selenium Test · Student · CSE
+Log out
+Language:
+JavaScript
+C
+HTML (soon)
+CSS (soon)
+Python (soon)
+Java (soon)
+JavaScript tutorial
+
+0 of 49 lessons finished
+
+JavaScript Basics
+JS Home
+🔒 JS Introduction
+🔒 JS Where To
+🔒 JS Output
+🔒 JS Syntax
+🔒 JS Operators
+🔒 JS If Conditions
+🔒 JS Loops
+🔒 JS Strings
+🔒 JS Numbers
+🔒 JS Functions
+🔒 JS Timers
+🔒 JS Objects
+🔒 JS Scope
+🔒 JS Dates
+🔒 JS Arrays
+🔒 JS Sets
+🔒 JS Maps
+🔒 JS Iterations
+🔒 JS Math
+🔒 JS RegExp
+🔒 JS Data Types
+🔒 JS Errors
+🔒 JS Debugging
+🔒 JS Style Guide
+🔒 JS Reference
+🔒 JS Projects
+🔒 JS Versions
+🔒 JS HTML DOM
+🔒 JS HTML Events
+🔒 JS HTML First
+JS Web API
+🔒 JS Window API
+🔒 JS Fetch API
+🔒 JS JSON
+🔒 JS Web API
+JS Advanced
+🔒 JS Temporal
+🔒 JS Functions (Advanced)
+🔒 JS Objects (Advanced)
+🔒 JS Classes
+🔒 JS Asynchronous
+🔒 JS Modules
+🔒 JS Meta & Proxy
+🔒 JS Typed Arrays
+🔒 JS DOM Navigation
+🔒 JS Graphics
+Old Technologies
+🔒 JS AJAX
+🔒 JS jQuery
+🔒 JS JSONP
+JS Examples
+🔒 JS Examples
+
+Lesson 1 of 49
+
+JS Home
+
+JavaScript is the language that makes web pages come alive: buttons click, menus open, games run. Press Run to run your first line.
+
+Example: read it, then press Run to see its output
+Run code
+Reset
+Output
+Press Run code to see the output here.
+Practice: Print your own name with console.log.
+Write similar code from scratch, without copying the example.
+
+Run
+Check my code
+Practice output
+Press Run to see your program’s output here.
+Next lesson →
+Pass the practice to unlock the next lesson.
+FAIL: Reference books
+Traceback (most recent call last):
+  File "D:\codeloop_backend\test_codeloop_full.py", line 86, in record
+    function()
+    ~~~~~~~~^^
+  File "D:\codeloop_backend\test_codeloop_full.py", line 360, in test_reference_books
+    click_navigation("Reference Books")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "D:\codeloop_backend\test_codeloop_full.py", line 74, in click_navigation
+    button.click()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\Hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webelement.py", line 117, in click
+    self._execute(Command.CLICK_ELEMENT)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webelement.py", line 532, in _execute
+    return self._parent.execute(command, params)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element <button class="nv">...</button> is not clickable at point (682, 26). Other element would receive the click: <div id="sp">...</div>
+  (Session info: chrome=158.0.8127.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff78fe42c85]
+	(No symbol) [0x7ff78fd44b20]
+	(No symbol) [0x7ff78fbb4313]
+	(No symbol) [0x7ff7903c5a42]
+	(No symbol) [0x7ff7903c405a]
+	(No symbol) [0x7ff7903c1f4f]
+	(No symbol) [0x7ff7903c16e0]
+	(No symbol) [0x7ff7903b6362]
+	(No symbol) [0x7ff7903d2b4a]
+	(No symbol) [0x7ff7903b5da9]
+	(No symbol) [0x7ff7903b5d40]
+	(No symbol) [0x7ff78fbe8551]
+	(No symbol) [0x7ff78fbcd3f1]
+	(No symbol) [0x7ff78fbce723]
+	(No symbol) [0x7ff7902a6cdf]
+	(No symbol) [0x7ff7902c83b8]
+	(No symbol) [0x7ff7902bca88]
+	(No symbol) [0x7ff78ff6aede]
+	(No symbol) [0x7ff78fd54003]
+	(No symbol) [0x7ff78fd4ebd4]
+	(No symbol) [0x7ff78fd4ed64]
+	(No symbol) [0x7ff78fd3796c]
+	(No symbol) [0x7ffaefade8d7]
+	(No symbol) [0x7ffaf174c53c]
+
+
+PAGE TEXT:
+CodeLoop
+while (learning) { build(); }
+CodeLoop
+Tutorials
+Projects
+Doubt Forum
+Hackathon Alerts
+Reference Books
+Selenium Test · Student · CSE
+Log out
+Language:
+JavaScript
+C
+HTML (soon)
+CSS (soon)
+Python (soon)
+Java (soon)
+JavaScript tutorial
+
+0 of 49 lessons finished
+
+JavaScript Basics
+JS Home
+🔒 JS Introduction
+🔒 JS Where To
+🔒 JS Output
+🔒 JS Syntax
+🔒 JS Operators
+🔒 JS If Conditions
+🔒 JS Loops
+🔒 JS Strings
+🔒 JS Numbers
+🔒 JS Functions
+🔒 JS Timers
+🔒 JS Objects
+🔒 JS Scope
+🔒 JS Dates
+🔒 JS Arrays
+🔒 JS Sets
+🔒 JS Maps
+🔒 JS Iterations
+🔒 JS Math
+🔒 JS RegExp
+🔒 JS Data Types
+🔒 JS Errors
+🔒 JS Debugging
+🔒 JS Style Guide
+🔒 JS Reference
+🔒 JS Projects
+🔒 JS Versions
+🔒 JS HTML DOM
+🔒 JS HTML Events
+🔒 JS HTML First
+JS Web API
+🔒 JS Window API
+🔒 JS Fetch API
+🔒 JS JSON
+🔒 JS Web API
+JS Advanced
+🔒 JS Temporal
+🔒 JS Functions (Advanced)
+🔒 JS Objects (Advanced)
+🔒 JS Classes
+🔒 JS Asynchronous
+🔒 JS Modules
+🔒 JS Meta & Proxy
+🔒 JS Typed Arrays
+🔒 JS DOM Navigation
+🔒 JS Graphics
+Old Technologies
+🔒 JS AJAX
+🔒 JS jQuery
+🔒 JS JSONP
+JS Examples
+🔒 JS Examples
+
+Lesson 1 of 49
+
+JS Home
+
+JavaScript is the language that makes web pages come alive: buttons click, menus open, games run. Press Run to run your first line.
+
+Example: read it, then press Run to see its output
+Run code
+Reset
+Output
+Press Run code to see the output here.
+Practice: Print your own name with console.log.
+Write similar code from scratch, without copying the example.
+
+Run
+Check my code
+Practice output
+Press Run to see your program’s output here.
+Next lesson →
+Pass the practice to unlock the next lesson.
+FAIL: Logout
+Traceback (most recent call last):
+  File "D:\codeloop_backend\test_codeloop_full.py", line 86, in record
+    function()
+    ~~~~~~~~^^
+  File "D:\codeloop_backend\test_codeloop_full.py", line 377, in test_logout
+    click_navigation("Log out")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\codeloop_backend\test_codeloop_full.py", line 70, in click_navigation
+    button = WebDriverWait(driver, timeout).until(
+        find_navigation
+    )
+  File "C:\Users\Hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\support\wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+
+
+PAGE TEXT:
+CodeLoop
+Tutorials
+Projects
+Doubt Forum
+Hackathon Alerts
+Reference Books
+Selenium Test · Student · CSE
+Log out
+Language:
+JavaScript
+C
+HTML (soon)
+CSS (soon)
+Python (soon)
+Java (soon)
+JavaScript tutorial
+
+0 of 49 lessons finished
+
+JavaScript Basics
+JS Home
+🔒 JS Introduction
+🔒 JS Where To
+🔒 JS Output
+🔒 JS Syntax
+🔒 JS Operators
+🔒 JS If Conditions
+🔒 JS Loops
+🔒 JS Strings
+🔒 JS Numbers
+🔒 JS Functions
+🔒 JS Timers
+🔒 JS Objects
+🔒 JS Scope
+🔒 JS Dates
+🔒 JS Arrays
+🔒 JS Sets
+🔒 JS Maps
+🔒 JS Iterations
+🔒 JS Math
+🔒 JS RegExp
+🔒 JS Data Types
+🔒 JS Errors
+🔒 JS Debugging
+🔒 JS Style Guide
+🔒 JS Reference
+🔒 JS Projects
+🔒 JS Versions
+🔒 JS HTML DOM
+🔒 JS HTML Events
+🔒 JS HTML First
+JS Web API
+🔒 JS Window API
+🔒 JS Fetch API
+🔒 JS JSON
+🔒 JS Web API
+JS Advanced
+🔒 JS Temporal
+🔒 JS Functions (Advanced)
+🔒 JS Objects (Advanced)
+🔒 JS Classes
+🔒 JS Asynchronous
+🔒 JS Modules
+🔒 JS Meta & Proxy
+🔒 JS Typed Arrays
+🔒 JS DOM Navigation
+🔒 JS Graphics
+Old Technologies
+🔒 JS AJAX
+🔒 JS jQuery
+🔒 JS JSONP
+JS Examples
+🔒 JS Examples
+
+Lesson 1 of 49
+
+JS Home
+
+JavaScript is the language that makes web pages come alive: buttons click, menus open, games run. Press Run to run your first line.
+
+Example: read it, then press Run to see its output
+Run code
+Reset
+Output
+Press Run code to see the output here.
+Practice: Print your own name with console.log.
+Write similar code from scratch, without copying the example.
+
+Run
+Check my code
+Practice output
+Press Run to see your program’s output here.
+Next lesson →
+Pass the practice to unlock the next lesson.
+FAIL: Login
+Traceback (most recent call last):
+  File "D:\codeloop_backend\test_codeloop_full.py", line 86, in record
+    function()
+    ~~~~~~~~^^
+  File "D:\codeloop_backend\test_codeloop_full.py", line 392, in test_login
+    driver.execute_script("""
+    ~~~~~~~~~~~~~~~~~~~~~^^^^
+        const buttons = [...document.querySelectorAll('#app button')];
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+        matches[0].click();
+        ^^^^^^^^^^^^^^^^^^^
+    """)
+    ^^^^
+  File "C:\Users\Hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 680, in execute_script
+    return self.execute(command, {"script": script, "args": converted_args})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.JavascriptException: Message: javascript error: Sign in tab not found
+  (Session info: chrome=158.0.8127.109)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff78fe42c85]
+	(No symbol) [0x7ff78fd44b20]
+	(No symbol) [0x7ff78fbb4313]
+	(No symbol) [0x7ff78fbb7b9e]
+	(No symbol) [0x7ff78fbb9b72]
+	(No symbol) [0x7ff78fbe972f]
+	(No symbol) [0x7ff78fbdf68a]
+	(No symbol) [0x7ff78fbe8551]
+	(No symbol) [0x7ff78fbcd3f1]
+	(No symbol) [0x7ff78fbce723]
+	(No symbol) [0x7ff7902a6cdf]
+	(No symbol) [0x7ff7902c83b8]
+	(No symbol) [0x7ff7902bca88]
+	(No symbol) [0x7ff78ff6aede]
+	(No symbol) [0x7ff78fd54003]
+	(No symbol) [0x7ff78fd4ebd4]
+	(No symbol) [0x7ff78fd4ed64]
+	(No symbol) [0x7ff78fd3796c]
+	(No symbol) [0x7ffaefade8d7]
+	(No symbol) [0x7ffaf174c53c]
+
+
+PAGE TEXT:
+CodeLoop
+Tutorials
+Projects
+Doubt Forum
+Hackathon Alerts
+Reference Books
+Selenium Test · Student · CSE
+Log out
+Language:
+JavaScript
+C
+HTML (soon)
+CSS (soon)
+Python (soon)
+Java (soon)
+JavaScript tutorial
+
+0 of 49 lessons finished
+
+JavaScript Basics
+JS Home
+🔒 JS Introduction
+🔒 JS Where To
+🔒 JS Output
+🔒 JS Syntax
+🔒 JS Operators
+🔒 JS If Conditions
+🔒 JS Loops
+🔒 JS Strings
+🔒 JS Numbers
+🔒 JS Functions
+🔒 JS Timers
+🔒 JS Objects
+🔒 JS Scope
+🔒 JS Dates
+🔒 JS Arrays
+🔒 JS Sets
+🔒 JS Maps
+🔒 JS Iterations
+🔒 JS Math
+🔒 JS RegExp
+🔒 JS Data Types
+🔒 JS Errors
+🔒 JS Debugging
+🔒 JS Style Guide
+🔒 JS Reference
+🔒 JS Projects
+🔒 JS Versions
+🔒 JS HTML DOM
+🔒 JS HTML Events
+🔒 JS HTML First
+JS Web API
+🔒 JS Window API
+🔒 JS Fetch API
+🔒 JS JSON
+🔒 JS Web API
+JS Advanced
+🔒 JS Temporal
+🔒 JS Functions (Advanced)
+🔒 JS Objects (Advanced)
+🔒 JS Classes
+🔒 JS Asynchronous
+🔒 JS Modules
+🔒 JS Meta & Proxy
+🔒 JS Typed Arrays
+🔒 JS DOM Navigation
+🔒 JS Graphics
+Old Technologies
+🔒 JS AJAX
+🔒 JS jQuery
+🔒 JS JSONP
+JS Examples
+🔒 JS Examples
+
+Lesson 1 of 49
+
+JS Home
+
+JavaScript is the language that makes web pages come alive: buttons click, menus open, games run. Press Run to run your first line.
+
+Example: read it, then press Run to see its output
+Run code
+Reset
+Output
+Press Run code to see the output here.
+Practice: Print your own name with console.log.
+Write similar code from scratch, without copying the example.
+
+Run
+Check my code
+Practice output
+Press Run to see your program’s output here.
+Next lesson →
+Pass the practice to unlock the next lesson.
+
+SCREENSHOTS
+-------------------------------------------------------
+D:\codeloop_backend\screenshots
+
+Project, doubt and hackathon forms were not submitted.

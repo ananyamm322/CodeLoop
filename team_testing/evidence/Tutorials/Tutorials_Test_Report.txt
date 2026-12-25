@@ -1,0 +1,216 @@
+=================================================================
+CODELOOP - TUTORIALS MODULE TEST REPORT
+=================================================================
+Date: 2026-12-24 13:25:35.143740
+Website: http://127.0.0.1:5500/
+Test account: tutorial_b1360302@test.com
+
+Total Tests: 8
+Passed: 2
+Failed: 6
+Skipped: 0
+
+TEST DETAILS
+-----------------------------------------------------------------
+SETUP | Registration and Dashboard | PASS | 11.87s
+TC01 | Tutorials Navigation | FAIL | 0.19s
+Details: Message: stale element reference: stale element not found
+  (Session info: chrome=159.0.8154.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6527ce485]
+	(No symbol) [0x7ff6526cde40]
+	(No symbol) [0x7ff65256156d]
+	(No symbol) [0x7ff652d93171]
+	(No symbol) [0x7ff652d923d6]
+	(No symbol) [0x7ff65256556d]
+	(No symbol) [0x7ff652563343]
+	(No symbol) [0x7ff652d8a3ed]
+	(No symbol) [0x7ff652d8a55f]
+	(No symbol) [0x7ff652dbbc04]
+	(No symbol) [0x7ff652dc0a8f]
+	(No symbol) [0x7ff652dbedbc]
+	(No symbol) [0x7ff652dbd01f]
+	(No symbol) [0x7ff652dbc7b0]
+	(No symbol) [0x7ff652db1980]
+	(No symbol) [0x7ff652dcda1a]
+	(No symbol) [0x7ff652db0ed9]
+	(No symbol) [0x7ff652db0e70]
+	(No symbol) [0x7ff652595941]
+	(No symbol) [0x7ff65257a7eb]
+	(No symbol) [0x7ff65257bb33]
+	(No symbol) [0x7ff652c96a3f]
+	(No symbol) [0x7ff652cb72f7]
+	(No symbol) [0x7ff652cab288]
+	(No symbol) [0x7ff6528f3a2e]
+	(No symbol) [0x7ff6526de1a3]
+	(No symbol) [0x7ff6526d8bd4]
+	(No symbol) [0x7ff6526d8d5e]
+	(No symbol) [0x7ff6526c0eec]
+	(No symbol) [0x7ffc51f6dda7]
+	(No symbol) [0x7ffc528b9c6c]
+
+TC02 | JavaScript Tutorial | PASS | 0.75s
+TC03 | JavaScript Execution | FAIL | 0.18s
+Details: Message: stale element reference: stale element not found
+  (Session info: chrome=159.0.8154.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6527ce485]
+	(No symbol) [0x7ff6526cde40]
+	(No symbol) [0x7ff65256156d]
+	(No symbol) [0x7ff652d93171]
+	(No symbol) [0x7ff652d923d6]
+	(No symbol) [0x7ff65256556d]
+	(No symbol) [0x7ff652563343]
+	(No symbol) [0x7ff652d8a3ed]
+	(No symbol) [0x7ff652d8a55f]
+	(No symbol) [0x7ff652dbc93c]
+	(No symbol) [0x7ff652db140a]
+	(No symbol) [0x7ff652dcda1a]
+	(No symbol) [0x7ff652db0ed9]
+	(No symbol) [0x7ff652db0e70]
+	(No symbol) [0x7ff652595941]
+	(No symbol) [0x7ff65257a7eb]
+	(No symbol) [0x7ff65257bb33]
+	(No symbol) [0x7ff652c96a3f]
+	(No symbol) [0x7ff652cb72f7]
+	(No symbol) [0x7ff652cab288]
+	(No symbol) [0x7ff6528f3a2e]
+	(No symbol) [0x7ff6526de1a3]
+	(No symbol) [0x7ff6526d8bd4]
+	(No symbol) [0x7ff6526d8d5e]
+	(No symbol) [0x7ff6526c0eec]
+	(No symbol) [0x7ffc51f6dda7]
+	(No symbol) [0x7ffc528b9c6c]
+
+TC04 | C Language Tutorial | FAIL | 0.77s
+Details: Message: stale element reference: stale element not found
+  (Session info: chrome=159.0.8154.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6527ce485]
+	(No symbol) [0x7ff6526cde40]
+	(No symbol) [0x7ff65256156d]
+	(No symbol) [0x7ff652d93171]
+	(No symbol) [0x7ff652d923d6]
+	(No symbol) [0x7ff65256556d]
+	(No symbol) [0x7ff652563343]
+	(No symbol) [0x7ff652d8a3ed]
+	(No symbol) [0x7ff652d8a55f]
+	(No symbol) [0x7ff652dbbc04]
+	(No symbol) [0x7ff652dbda43]
+	(No symbol) [0x7ff652dbc028]
+	(No symbol) [0x7ff652db1980]
+	(No symbol) [0x7ff652dcda1a]
+	(No symbol) [0x7ff652db0ed9]
+	(No symbol) [0x7ff652db0e70]
+	(No symbol) [0x7ff652595941]
+	(No symbol) [0x7ff65257a7eb]
+	(No symbol) [0x7ff65257bb33]
+	(No symbol) [0x7ff652c96a3f]
+	(No symbol) [0x7ff652cb72f7]
+	(No symbol) [0x7ff652cab288]
+	(No symbol) [0x7ff6528f3a2e]
+	(No symbol) [0x7ff6526de1a3]
+	(No symbol) [0x7ff6526d8bd4]
+	(No symbol) [0x7ff6526d8d5e]
+	(No symbol) [0x7ff6526c0eec]
+	(No symbol) [0x7ffc51f6dda7]
+	(No symbol) [0x7ffc528b9c6c]
+
+TC05 | Language Switching | FAIL | 0.18s
+Details: Message: stale element reference: stale element not found
+  (Session info: chrome=159.0.8154.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6527ce485]
+	(No symbol) [0x7ff6526cde40]
+	(No symbol) [0x7ff65256156d]
+	(No symbol) [0x7ff652d93171]
+	(No symbol) [0x7ff652d923d6]
+	(No symbol) [0x7ff65256556d]
+	(No symbol) [0x7ff652563343]
+	(No symbol) [0x7ff652d8a3ed]
+	(No symbol) [0x7ff652d8a55f]
+	(No symbol) [0x7ff652dbc93c]
+	(No symbol) [0x7ff652db140a]
+	(No symbol) [0x7ff652dcda1a]
+	(No symbol) [0x7ff652db0ed9]
+	(No symbol) [0x7ff652db0e70]
+	(No symbol) [0x7ff652595941]
+	(No symbol) [0x7ff65257a7eb]
+	(No symbol) [0x7ff65257bb33]
+	(No symbol) [0x7ff652c96a3f]
+	(No symbol) [0x7ff652cb72f7]
+	(No symbol) [0x7ff652cab288]
+	(No symbol) [0x7ff6528f3a2e]
+	(No symbol) [0x7ff6526de1a3]
+	(No symbol) [0x7ff6526d8bd4]
+	(No symbol) [0x7ff6526d8d5e]
+	(No symbol) [0x7ff6526c0eec]
+	(No symbol) [0x7ffc51f6dda7]
+	(No symbol) [0x7ffc528b9c6c]
+
+TC06 | User Interface Testing | FAIL | 0.19s
+Details: Message: stale element reference: stale element not found
+  (Session info: chrome=159.0.8154.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6527ce485]
+	(No symbol) [0x7ff6526cde40]
+	(No symbol) [0x7ff65256156d]
+	(No symbol) [0x7ff652d93171]
+	(No symbol) [0x7ff652d923d6]
+	(No symbol) [0x7ff65256556d]
+	(No symbol) [0x7ff652565400]
+	(No symbol) [0x7ff652563343]
+	(No symbol) [0x7ff65256690c]
+	(No symbol) [0x7ff652596b1f]
+	(No symbol) [0x7ff65258cdda]
+	(No symbol) [0x7ff652595941]
+	(No symbol) [0x7ff65257a7eb]
+	(No symbol) [0x7ff65257bb33]
+	(No symbol) [0x7ff652c96a3f]
+	(No symbol) [0x7ff652cb72f7]
+	(No symbol) [0x7ff652cab288]
+	(No symbol) [0x7ff6528f3a2e]
+	(No symbol) [0x7ff6526de1a3]
+	(No symbol) [0x7ff6526d8bd4]
+	(No symbol) [0x7ff6526d8d5e]
+	(No symbol) [0x7ff6526c0eec]
+	(No symbol) [0x7ffc51f6dda7]
+	(No symbol) [0x7ffc528b9c6c]
+
+TC07 | Performance Testing | FAIL | 0.19s
+Details: Message: stale element reference: stale element not found
+  (Session info: chrome=159.0.8154.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6527ce485]
+	(No symbol) [0x7ff6526cde40]
+	(No symbol) [0x7ff65256156d]
+	(No symbol) [0x7ff652d93171]
+	(No symbol) [0x7ff652d923d6]
+	(No symbol) [0x7ff65256556d]
+	(No symbol) [0x7ff652563343]
+	(No symbol) [0x7ff652d8a3ed]
+	(No symbol) [0x7ff652d8a55f]
+	(No symbol) [0x7ff652dbc93c]
+	(No symbol) [0x7ff652db140a]
+	(No symbol) [0x7ff652dcda1a]
+	(No symbol) [0x7ff652db0ed9]
+	(No symbol) [0x7ff652db0e70]
+	(No symbol) [0x7ff652595941]
+	(No symbol) [0x7ff65257a7eb]
+	(No symbol) [0x7ff65257bb33]
+	(No symbol) [0x7ff652c96a3f]
+	(No symbol) [0x7ff652cb72f7]
+	(No symbol) [0x7ff652cab288]
+	(No symbol) [0x7ff6528f3a2e]
+	(No symbol) [0x7ff6526de1a3]
+	(No symbol) [0x7ff6526d8bd4]
+	(No symbol) [0x7ff6526d8d5e]
+	(No symbol) [0x7ff6526c0eec]
+	(No symbol) [0x7ffc51f6dda7]
+	(No symbol) [0x7ffc528b9c6c]

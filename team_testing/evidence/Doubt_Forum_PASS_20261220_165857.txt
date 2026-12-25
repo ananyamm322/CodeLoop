@@ -1,0 +1,9 @@
+CodeLoop - Doubt_Forum Selenium Test
+Date: 2026-12-20 16:58:57.535632
+RESULT: PASS
+
+PASS: Doubt Forum page opened
+PASS: Doubt title, topic, details and guidance controls are visible
+PASS: Doubt form controls accept input and selection
+PASS: Needs guidance filter is clickable
+PASS: All doubts filter is clickable

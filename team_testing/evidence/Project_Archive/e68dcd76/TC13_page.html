@@ -1,0 +1,65 @@
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>CodeLoop</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&amp;family=Manrope:wght@400;600;800&amp;family=JetBrains+Mono&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  
+  <div id="bg">
+    <svg viewBox="0 0 120 60">
+      <path d="M60 30 C75 8 110 8 110 30 S75 52 60 30 S10 8 10 30 S45 52 60 30Z"></path>
+    </svg>
+  </div>
+
+  
+  
+
+  
+  <div id="app"><div><header class="top"><b class="br"><span><svg viewBox="-6 -4 132 68"><path class="lp2" d="M60 30 C75 8 110 8 110 30 S75 52 60 30 S10 8 10 30 S45 52 60 30Z"></path><circle class="dot" r="5"></circle></svg></span>CodeLoop</b><nav><button class="nv">Tutorials</button><button class="nv on">Projects</button><button class="nv">Doubt Forum</button><button class="nv">Hackathon Alerts</button><button class="nv">Reference Books</button></nav><span class="us">Archive Test · Student · CSE</span><button id="focus-toggle" class="b g">Start Focus Mode</button><span id="focus-status" class="us" role="status">Focus Mode OFF</span><p id="focus-notice" class="er" hidden="" role="alert"></p><button class="b g">Log out</button></header><main><div><div class="row"><button class="chip on">Project Archive</button><button class="chip">Browse projects</button></div><div><div class="cd"><h2>Project Archive</h2><p class="mu">Share your projects so juniors can learn from them. Anyone signed in can upload and browse.</p><div class="row"><button class="b">＋ Upload a project</button></div><input type="search" placeholder="Search projects, tags, departments…"></div><div class="cd" hidden=""><h3>Step 1: Tell us about yourself</h3><label>Your full name<input></label><label>Department name<select><option>CSE</option><option>ECE</option><option>EEE</option><option>Mechanical</option><option>Civil</option><option>Other</option></select></label><label>Semester<select><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label><label>Division / section<input placeholder="e.g. C"></label><label>Subject / course for this project<input placeholder="e.g. Web Technology Lab"></label><label>Project type<select><option>Mini project</option><option>Lab project</option><option>Hackathon</option><option>Personal project</option><option>Final year project</option></select></label><label>Faculty guide / mentor<input></label><label>Team members (names, comma separated)<input></label><p class="er"></p><button class="b">Continue to project details →</button><hr><div hidden=""><label>Project title<input></label><label>Short description<textarea rows="3"></textarea></label><label>Tags (comma separated)<input placeholder="javascript, web, iot"></label><label>Link, e.g. GitHub repo (https://…)<input type="url"></label><label>Code file (optional, up to 80 KB)<input type="file"></label><p class="er"></p><button class="b">Upload to archive</button></div></div><div class="gr"><p class="mu">No projects yet. Be the first to upload one!</p></div></div></div></main></div></div>
+
+  <script src="script.js"></script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+
+</body></html>

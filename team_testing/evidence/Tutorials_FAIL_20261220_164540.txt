@@ -1,0 +1,43 @@
+CodeLoop - Tutorials Selenium Test
+Date: 2026-12-20 16:45:40.494735
+Result: FAIL
+
+
+FAIL DETAILS:
+Traceback (most recent call last):
+  File "D:\codeloop_backend\team_testing\01_Tutorials.py", line 155, in <module>
+    wait.until(
+    ~~~~~~~~~~^
+        EC.visibility_of_element_located(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            (By.XPATH, "//*[normalize-space()='Language:']")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "C:\Users\Hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\support\wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6a01a2c85]
+	(No symbol) [0x7ff6a00a4b20]
+	(No symbol) [0x7ff69ff14313]
+	(No symbol) [0x7ff6a071fb11]
+	(No symbol) [0x7ff6a071fd6c]
+	(No symbol) [0x7ff6a074e117]
+	(No symbol) [0x7ff69ff48551]
+	(No symbol) [0x7ff69ff2d3f1]
+	(No symbol) [0x7ff69ff2e723]
+	(No symbol) [0x7ff6a0606cdf]
+	(No symbol) [0x7ff6a06283b8]
+	(No symbol) [0x7ff6a061ca88]
+	(No symbol) [0x7ff6a02caede]
+	(No symbol) [0x7ff6a00b4003]
+	(No symbol) [0x7ff6a00aebd4]
+	(No symbol) [0x7ff6a00aed64]
+	(No symbol) [0x7ff6a009796c]
+	(No symbol) [0x7ffaefade8d7]
+	(No symbol) [0x7ffaf174c53c]
+

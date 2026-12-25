@@ -1,0 +1,47 @@
+CodeLoop - Project_Archive Selenium Test
+Date: 2026-12-24 09:34:13.366861
+RESULT: FAIL
+=============================================
+
+
+Completed checks: 0
+
+FAIL DETAILS:
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 273, in <module>
+    email = start(driver, wait, member)
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 166, in start
+    wait.until(
+    ~~~~~~~~~~^
+        EC.visibility_of_element_located(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\.venv\Lib\site-packages\selenium\webdriver\support\wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6692ee485]
+	(No symbol) [0x7ff6691ede40]
+	(No symbol) [0x7ff66908156d]
+	(No symbol) [0x7ff6698dacd1]
+	(No symbol) [0x7ff6698daf2c]
+	(No symbol) [0x7ff669907017]
+	(No symbol) [0x7ff6690b5941]
+	(No symbol) [0x7ff66909a7eb]
+	(No symbol) [0x7ff66909bb33]
+	(No symbol) [0x7ff6697b6a3f]
+	(No symbol) [0x7ff6697d72f7]
+	(No symbol) [0x7ff6697cb288]
+	(No symbol) [0x7ff669413a2e]
+	(No symbol) [0x7ff6691fe1a3]
+	(No symbol) [0x7ff6691f8bd4]
+	(No symbol) [0x7ff6691f8d5e]
+	(No symbol) [0x7ff6691e0eec]
+	(No symbol) [0x7ffc51f6dda7]
+	(No symbol) [0x7ffc528b9c6c]
+

@@ -1,0 +1,227 @@
+=================================================================
+CODELOOP PROJECT ARCHIVE TEST SUMMARY
+=================================================================
+Date: 2026-12-24 13:44:26.978186
+Total Tests : 19
+Passed      : 11
+Failed      : 8
+Skipped     : 0
+
+TEST DETAILS
+SETUP | Registration and Dashboard | PASS | 4.236s
+
+TC01 | Archive Navigation | PASS | 0.057s
+
+TC02 | Upload Form UI | PASS | 0.79s
+
+TC03 | Mandatory Field Validation | PASS | 1.335s
+
+TC04 | Valid Student Details | PASS | 4.006s
+
+TC05 | Empty Project Title | PASS | 1.788s
+
+TC06 | Empty Description | PASS | 1.163s
+
+TC07 | Invalid Link | PASS | 5.213s
+
+TC08 | Valid Project Upload | PASS | 6.256s
+
+TC09 | Search by Title | PASS | 0.051s
+
+TC10 | Search by Tag | FAIL | 30.356s
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 268, in record
+    fn(d,w)
+    ~~^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 206, in tc10
+    wait_project(w,TITLE)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 147, in wait_project
+    dom(wait, card_path(title))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 66, in dom
+    return until(wait, lambda d: d.execute_script(DOM, xpath, action, value), f'{action}: {xpath}')
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 63, in until
+    return wait.until(attempt, message=message)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\.venv\Lib\site-packages\selenium\webdriver\support\wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: exists: //h3[normalize-space(.)='Selenium Project fd75e4f1']/ancestor::div[contains(concat(' ',normalize-space(@class),' '),' cd ')][1]
+
+
+TC11 | Invalid Search | PASS | 2.394s
+
+TC12 | View Uploaded Code | FAIL | 30.924s
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 268, in record
+    fn(d,w)
+    ~~^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 217, in tc12
+    wait_project(w,TITLE)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 147, in wait_project
+    dom(wait, card_path(title))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 66, in dom
+    return until(wait, lambda d: d.execute_script(DOM, xpath, action, value), f'{action}: {xpath}')
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 63, in until
+    return wait.until(attempt, message=message)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\.venv\Lib\site-packages\selenium\webdriver\support\wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: exists: //h3[normalize-space(.)='Selenium Project fd75e4f1']/ancestor::div[contains(concat(' ',normalize-space(@class),' '),' cd ')][1]
+
+
+TC13 | BVA - 81919 Bytes | FAIL | 30.403s
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 268, in record
+    fn(d,w)
+    ~~^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 262, in <lambda>
+    TESTS=[('TC01','Archive Navigation',tc01),('TC02','Upload Form UI',tc02),('TC03','Mandatory Field Validation',tc03),('TC04','Valid Student Details',tc04),('TC05','Empty Project Title',tc05),('TC06','Empty Description',tc06),('TC07','Invalid Link',tc07),('TC08','Valid Project Upload',tc08),('TC09','Search by Title',tc09),('TC10','Search by Tag',tc10),('TC11','Invalid Search',tc11),('TC12','View Uploaded Code',tc12),('TC13','BVA - 81919 Bytes',lambda d,w:boundary(d,w,81919)),('TC14','BVA - 81920 Bytes',lambda d,w:boundary(d,w,81920)),('TC15','BVA - 81921 Bytes',lambda d,w:boundary(d,w,81921)),('TC16','Search Performance',tc16),('TC17','Loading Performance',tc17),('TC18','Delete Project',tc18)]
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                             ~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 225, in boundary
+    project_form(d,w,title,'Boundary value analysis','BVA','',path)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 130, in project_form
+    details(driver, wait)
+    ~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 119, in details
+    select(wait, 'Department name', 'CSE')
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 85, in select
+    dom(wait, label_path(label, 'select'), 'select', value)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 66, in dom
+    return until(wait, lambda d: d.execute_script(DOM, xpath, action, value), f'{action}: {xpath}')
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 63, in until
+    return wait.until(attempt, message=message)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\.venv\Lib\site-packages\selenium\webdriver\support\wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: select: //label[starts-with(normalize-space(.),'Department name')]/select
+
+
+TC14 | BVA - 81920 Bytes | FAIL | 30.552s
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 268, in record
+    fn(d,w)
+    ~~^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 262, in <lambda>
+    TESTS=[('TC01','Archive Navigation',tc01),('TC02','Upload Form UI',tc02),('TC03','Mandatory Field Validation',tc03),('TC04','Valid Student Details',tc04),('TC05','Empty Project Title',tc05),('TC06','Empty Description',tc06),('TC07','Invalid Link',tc07),('TC08','Valid Project Upload',tc08),('TC09','Search by Title',tc09),('TC10','Search by Tag',tc10),('TC11','Invalid Search',tc11),('TC12','View Uploaded Code',tc12),('TC13','BVA - 81919 Bytes',lambda d,w:boundary(d,w,81919)),('TC14','BVA - 81920 Bytes',lambda d,w:boundary(d,w,81920)),('TC15','BVA - 81921 Bytes',lambda d,w:boundary(d,w,81921)),('TC16','Search Performance',tc16),('TC17','Loading Performance',tc17),('TC18','Delete Project',tc18)]
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         ~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 225, in boundary
+    project_form(d,w,title,'Boundary value analysis','BVA','',path)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 130, in project_form
+    details(driver, wait)
+    ~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 118, in details
+    fill(wait, 'Your full name', NAME)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 82, in fill
+    dom(wait, label_path(label, tag), 'fill', value)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 66, in dom
+    return until(wait, lambda d: d.execute_script(DOM, xpath, action, value), f'{action}: {xpath}')
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 63, in until
+    return wait.until(attempt, message=message)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\.venv\Lib\site-packages\selenium\webdriver\support\wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: fill: //label[starts-with(normalize-space(.),'Your full name')]/input
+
+
+TC15 | BVA - 81921 Bytes | FAIL | 30.92s
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 268, in record
+    fn(d,w)
+    ~~^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 262, in <lambda>
+    TESTS=[('TC01','Archive Navigation',tc01),('TC02','Upload Form UI',tc02),('TC03','Mandatory Field Validation',tc03),('TC04','Valid Student Details',tc04),('TC05','Empty Project Title',tc05),('TC06','Empty Description',tc06),('TC07','Invalid Link',tc07),('TC08','Valid Project Upload',tc08),('TC09','Search by Title',tc09),('TC10','Search by Tag',tc10),('TC11','Invalid Search',tc11),('TC12','View Uploaded Code',tc12),('TC13','BVA - 81919 Bytes',lambda d,w:boundary(d,w,81919)),('TC14','BVA - 81920 Bytes',lambda d,w:boundary(d,w,81920)),('TC15','BVA - 81921 Bytes',lambda d,w:boundary(d,w,81921)),('TC16','Search Performance',tc16),('TC17','Loading Performance',tc17),('TC18','Delete Project',tc18)]
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     ~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 225, in boundary
+    project_form(d,w,title,'Boundary value analysis','BVA','',path)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 130, in project_form
+    details(driver, wait)
+    ~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 117, in details
+    open_form(driver, wait)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 114, in open_form
+    dom(wait, STEP1)
+    ~~~^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 66, in dom
+    return until(wait, lambda d: d.execute_script(DOM, xpath, action, value), f'{action}: {xpath}')
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 63, in until
+    return wait.until(attempt, message=message)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\.venv\Lib\site-packages\selenium\webdriver\support\wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: exists: //h3[contains(.,'Step 1:')]
+
+
+TC16 | Search Performance | FAIL | 30.381s
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 268, in record
+    fn(d,w)
+    ~~^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 237, in tc16
+    wait_text(w,'No projects yet.')
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 76, in wait_text
+    until(wait, lambda d: text.lower() in d.execute_script('return document.body.innerText').lower(), f'Expected text: {text}')
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 63, in until
+    return wait.until(attempt, message=message)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\.venv\Lib\site-packages\selenium\webdriver\support\wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: Expected text: No projects yet.
+
+
+TC17 | Loading Performance | FAIL | 30.435s
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 268, in record
+    fn(d,w)
+    ~~^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 250, in tc17
+    wait_project(w,TITLE)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 147, in wait_project
+    dom(wait, card_path(title))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 66, in dom
+    return until(wait, lambda d: d.execute_script(DOM, xpath, action, value), f'{action}: {xpath}')
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 63, in until
+    return wait.until(attempt, message=message)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\.venv\Lib\site-packages\selenium\webdriver\support\wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: exists: //h3[normalize-space(.)='Selenium Project fd75e4f1']/ancestor::div[contains(concat(' ',normalize-space(@class),' '),' cd ')][1]
+
+
+TC18 | Delete Project | FAIL | 30.161s
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 268, in record
+    fn(d,w)
+    ~~^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 257, in tc18
+    delete(d,w,TITLE)
+    ~~~~~~^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 154, in delete
+    wait_project(wait, title)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 147, in wait_project
+    dom(wait, card_path(title))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 66, in dom
+    return until(wait, lambda d: d.execute_script(DOM, xpath, action, value), f'{action}: {xpath}')
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\team_testing\02_Project_Archive.py", line 63, in until
+    return wait.until(attempt, message=message)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\se\Cl\codeloop_backend\.venv\Lib\site-packages\selenium\webdriver\support\wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: exists: //h3[normalize-space(.)='Selenium Project fd75e4f1']/ancestor::div[contains(concat(' ',normalize-space(@class),' '),' cd ')][1]
+
