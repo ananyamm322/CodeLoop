@@ -38,7 +38,7 @@ app.use(express.json({ limit: '200kb' }));
   dateStrings: true,
 });*/
 
-const pool = mysql.createPool({
+const db = mysql.createPool({
     host: process.env.DB_HOST,
     port: Number(process.env.DB_PORT || 3306),
     user: process.env.DB_USER,
@@ -63,6 +63,9 @@ const pool = mysql.createPool({
     connectionLimit: 10,
     queueLimit: 0
 });
+
+// Preserve compatibility with any code using pool
+const pool = db;
 
 // ======================================================
 // Helpers
