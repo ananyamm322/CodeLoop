@@ -37,12 +37,20 @@ app.use(express.json({ limit: '200kb' }));
   connectionLimit: 10,
   dateStrings: true,
 });*/
+
 const pool = mysql.createPool({
     host: process.env.DB_HOST,
     port: Number(process.env.DB_PORT || 3306),
     user: process.env.DB_USER,
     password: process.env.DB_PASSWORD,
     database: process.env.DB_NAME,
+
+    ...(process.env.DB_SERVER_PUBLIC_KEY
+        ? {
+            serverPublicKey:
+                process.env.DB_SERVER_PUBLIC_KEY.replace(/\\n/g, "\n")
+        }
+        : {}),
 
     ssl: process.env.DB_SSL_CA
         ? {
