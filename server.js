@@ -27,7 +27,7 @@ const publicDir = path.join(__dirname, 'public');
 app.use(cors(ALLOWED_ORIGINS.length ? { origin: ALLOWED_ORIGINS } : {}));
 app.use(express.json({ limit: '200kb' }));
 
-const db = mysql.createPool({
+/*const db = mysql.createPool({
   host: process.env.DB_HOST || process.env.MYSQLHOST || 'localhost',
   port: Number(process.env.DB_PORT || process.env.MYSQLPORT || 3307),
   user: process.env.DB_USER || process.env.MYSQLUSER || 'root',
@@ -36,6 +36,24 @@ const db = mysql.createPool({
   waitForConnections: true,
   connectionLimit: 10,
   dateStrings: true,
+});*/
+const pool = mysql.createPool({
+    host: process.env.DB_HOST,
+    port: Number(process.env.DB_PORT || 3306),
+    user: process.env.DB_USER,
+    password: process.env.DB_PASSWORD,
+    database: process.env.DB_NAME,
+
+    ssl: process.env.DB_SSL_CA
+        ? {
+            ca: process.env.DB_SSL_CA.replace(/\\n/g, "\n"),
+            rejectUnauthorized: true
+        }
+        : undefined,
+
+    waitForConnections: true,
+    connectionLimit: 10,
+    queueLimit: 0
 });
 
 // ======================================================
